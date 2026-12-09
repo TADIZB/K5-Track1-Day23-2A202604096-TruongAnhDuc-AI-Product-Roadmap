@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
+- Họ và tên: Trương Anh Đức
+- Mã học viên: 2A202604096
 - Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Nhóm: làm một mình
+- Thành viên nhóm: Trương Anh Đức
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: Trợ lý AI nhắn tin qua Zalo OA và website của phòng khám đa khoa tư nhân, trả lời câu hỏi hành chính (giờ khám, giá dịch vụ, chuẩn bị trước xét nghiệm) và đặt lịch khám cho bệnh nhân; không chẩn đoán, gặp triệu chứng nguy hiểm thì chuyển nhân viên y tế
 
 | Nhiệm vụ | File |
 |---|---|
