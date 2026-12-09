@@ -104,11 +104,11 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 - Họ và tên: Trương Anh Đức
 - Mã học viên: 2A202604096
-- Lớp: <!-- Điền -->
-- Nhóm: làm một mình
-- Thành viên nhóm: Trương Anh Đức
-- Repo làm chung của nhóm: làm một mình
-- Sản phẩm AI của nhóm: Trợ lý AI nhắn tin qua Zalo OA và website của phòng khám đa khoa tư nhân, trả lời câu hỏi hành chính (giờ khám, giá dịch vụ, chuẩn bị trước xét nghiệm) và đặt lịch khám cho bệnh nhân; không chẩn đoán, gặp triệu chứng nguy hiểm thì chuyển nhân viên y tế
+- Lớp: K5 · Track 1
+- Nhóm: Canbua
+- Thành viên nhóm: Trương Anh Đức; Nguyễn Huy Hoàng
+- Repo làm chung của nhóm: không có
+- Sản phẩm AI của nhóm: Trợ lý đặt vé cho nhà xe khách nhỏ (Nhà xe Đồng Hành, tên giả, dữ liệu tự tạo): AI đọc tin nhắn Zalo của khách, trích 8 trường đặt vé và soạn câu trả lời, nhân viên nhà xe xác nhận giữ chỗ. Nối tiếp bài đánh giá ở [Day 21](https://github.com/nguyen-huy-hoang-1708/K5-Track1-Day21-2A202603366-NguyenHuyHoang).
 
 | Nhiệm vụ | File |
 |---|---|
